@@ -1,0 +1,149 @@
+{
+  "questions": [
+    {
+      "sourceId": "act-ls1-q1",
+      "answers": ["Boat", "Moon", "Kite", "Leaf"],
+      "content": {
+        "prompt": "Which word starts with the same sound as bell?",
+        "subPrompt": "Say bell slowly and listen to its first sound.",
+        "hint": "Listen for /b/.",
+        "explanation": "Boat and bell both begin with /b/."
+      }
+    },
+    {
+      "sourceId": "act-ls2-q1",
+      "answers": ["Map", "Rug", "Net", "Fin"],
+      "content": {
+        "prompt": "Which word has the same middle sound as jam?",
+        "subPrompt": "Say jam slowly and listen to the vowel.",
+        "hint": "Listen for the short A sound.",
+        "explanation": "Map and jam both have the short A sound."
+      }
+    },
+    {
+      "sourceId": "act-ls3-q1",
+      "answers": ["Shop", "Chop", "Thin", "Whale"],
+      "content": {
+        "prompt": "Which word starts with the sound you hear at the start of sheep?",
+        "subPrompt": "Say sheep and listen for /sh/.",
+        "hint": "Look for S and H together at the start.",
+        "explanation": "Shop and sheep both start with /sh/."
+      }
+    },
+    {
+      "sourceId": "act-pb1-q1",
+      "answers": ["pan", "pat", "pin", "man"],
+      "content": {
+        "prompt": "Blend the sounds to find a word for something you cook in.",
+        "subPrompt": "Blend: /p/ - /æ/ - /n/",
+        "hint": "Keep the short A sound between /p/ and /n/.",
+        "explanation": "The sounds /p/, /æ/, and /n/ make pan.",
+        "blendedTarget": "pan",
+        "phonicsTiles": [
+          {"letter": "P", "sound": "/p/", "audioLabel": "p"},
+          {"letter": "A", "sound": "/æ/", "audioLabel": "short a"},
+          {"letter": "N", "sound": "/n/", "audioLabel": "n"}
+        ]
+      }
+    },
+    {
+      "sourceId": "act-pb2-q1",
+      "answers": ["net", "pet", "nut", "neck"],
+      "content": {
+        "prompt": "Blend the sounds to name what you can use to catch a butterfly.",
+        "subPrompt": "Blend: /n/ - /ɛ/ - /t/",
+        "hint": "Listen for the short E in the middle.",
+        "explanation": "The sounds /n/, /ɛ/, and /t/ make net.",
+        "blendedTarget": "net",
+        "phonicsTiles": [
+          {"letter": "N", "sound": "/n/", "audioLabel": "n"},
+          {"letter": "E", "sound": "/ɛ/", "audioLabel": "short e"},
+          {"letter": "T", "sound": "/t/", "audioLabel": "t"}
+        ]
+      }
+    },
+    {
+      "sourceId": "act-pb3-q1",
+      "answers": ["step", "stop", "stem", "steep"],
+      "content": {
+        "prompt": "Blend the sounds to name one movement you make as you walk.",
+        "subPrompt": "Blend: /s/ - /t/ - /ɛ/ - /p/",
+        "hint": "Start with /s/ and /t/ and keep both sounds.",
+        "explanation": "The sounds /s/, /t/, /ɛ/, and /p/ make step.",
+        "blendedTarget": "step",
+        "phonicsTiles": [
+          {"letter": "S", "sound": "/s/", "audioLabel": "s"},
+          {"letter": "T", "sound": "/t/", "audioLabel": "t"},
+          {"letter": "E", "sound": "/ɛ/", "audioLabel": "short e"},
+          {"letter": "P", "sound": "/p/", "audioLabel": "p"}
+        ]
+      }
+    },
+    {
+      "sourceId": "act-sw1-q1",
+      "answers": ["the", "then", "they", "there"],
+      "content": {
+        "prompt": "Which word goes right before the name of the object we are pointing to?",
+        "contextSentenceWithBlank": "Please hand me _____ red cup.",
+        "targetSightWord": "the",
+        "hint": "Pick the word that points to a specific cup.",
+        "explanation": "Please hand me the red cup is a complete sentence."
+      }
+    },
+    {
+      "sourceId": "act-sw2-q1",
+      "answers": ["helped", "helper", "helping", "helpful"],
+      "content": {
+        "prompt": "Which word tells what Ava did for her neighbor yesterday?",
+        "contextSentenceWithBlank": "Yesterday Ava _____ her neighbor carry the bags.",
+        "targetSightWord": "helped",
+        "hint": "The action happened yesterday.",
+        "explanation": "Helped is the past-tense action that completes the sentence."
+      }
+    },
+    {
+      "sourceId": "act-sw3-q1",
+      "answers": ["Where", "Were", "While", "With"],
+      "content": {
+        "prompt": "Which word would you use to ask for the location of the keys?",
+        "contextSentenceWithBlank": "_____ did you put the keys?",
+        "targetSightWord": "Where",
+        "hint": "Look for the question word that asks about a place.",
+        "explanation": "Where asks what place the keys are in."
+      }
+    },
+    {
+      "sourceId": "act-comp1-q1",
+      "answers": ["A yellow scarf", "A blue hat", "A green coat", "A red mitten"],
+      "content": {
+        "passageTitle": "The Park Bench",
+        "passageText": "Mina saw a yellow scarf on the park bench. She took the scarf to the park office. The ranger put it in the lost and found.",
+        "prompt": "What did Mina find on the bench?",
+        "hint": "Look at the first sentence.",
+        "explanation": "The first sentence says Mina saw a yellow scarf."
+      }
+    },
+    {
+      "sourceId": "act-comp2-q1",
+      "answers": ["They drew pictures on them.", "They shared them with a friend.", "They clipped them to a line.", "They packed them in a bag."],
+      "content": {
+        "passageTitle": "Window Flags",
+        "passageText": "Ben and Rosa cut three flags from colored paper. They drew a picture on each flag. Then they clipped the flags to a line beside the window.",
+        "prompt": "What did Ben and Rosa do after cutting the flags and before hanging them?",
+        "hint": "Read the middle sentence.",
+        "explanation": "They drew the pictures after cutting the flags and before clipping them to the line."
+      }
+    },
+    {
+      "sourceId": "act-comp3-q1",
+      "answers": ["She wanted to see how much it grew.", "She wanted to know when she planted it.", "She wanted to see how hot the room was.", "She wanted to find out how many leaves it had."],
+      "content": {
+        "passageTitle": "A Mark on the Stick",
+        "passageText": "Every Monday, Noor held a craft stick next to her bean plant and drew a line at the top of the stem. After three weeks, she lined up the marks and grinned at how far apart the first and last marks were.",
+        "prompt": "Why did Noor keep marking the stick?",
+        "hint": "Think about what the distance between the marks tells her.",
+        "explanation": "The marks recorded the plant's height so Noor could compare it from week to week."
+      }
+    }
+  ]
+}
