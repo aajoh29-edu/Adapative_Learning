@@ -3,15 +3,21 @@ from copy import deepcopy
 from functools import lru_cache
 from pathlib import Path
 
-DATA_FILE = (
-    Path(__file__).resolve().parents[1] / "seeds" / "data" / "curriculum_seed.json"
-)
+DATA_FILE = (Path(__file__).resolve().parents[1] / "seeds" / "data" / "curriculum_seed.json")
+MATH_FILE = DATA_FILE.with_name("math_curriculum.json")
 
 
 @lru_cache(maxsize=1)
 def curriculum() -> dict:
     with DATA_FILE.open(encoding="utf-8") as source:
-        return json.load(source)
+        data = json.load(source)
+    if MATH_FILE.exists():
+        with MATH_FILE.open(encoding="utf-8") as source:
+            math = json.load(source)
+        for key in ("readingLevels", "categories", "skills", "lessons"):
+            data[key] = data[key] + math.get(key, [])
+    return data
+    
 
 
 def public_lesson(lesson: dict) -> dict:
